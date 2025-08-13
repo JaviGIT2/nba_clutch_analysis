@@ -1,0 +1,35 @@
+
+============================================================
+CLUTCH SHOT QUALITY ANALYSIS: STEPHEN CURRY
+============================================================
+
+Analyzed 1443 total shots
+Clutch shots (4th/OT + ≤5 min or ≤5 shot clock): 290
+Regular shots: 1153
+
+==================================================
+CLUTCH PERFORMANCE SUMMARY
+==================================================
+
+📊 FIELD GOAL PERCENTAGES:
+   Clutch Actual FG%:    0.462 (46.2%)
+   Clutch Expected FG%:  0.489 (48.9%)
+   Regular Actual FG%:   0.448 (44.8%)
+   Regular Expected FG%: 0.437 (43.7%)
+
+🎯 PERFORMANCE vs EXPECTED:
+   Clutch Performance:   -0.027
+   Regular Performance:  +0.011
+   Clutch Advantage:     -0.037
+
+🏀 SHOT DIFFICULTY:
+   Clutch Shot Quality:  0.489 (higher = easier shots)
+   Regular Shot Quality: 0.437
+   Difficulty Change:    +0.052
+
+🔍 CLUTCH ANALYSIS:
+   Rating: ❌ POOR CLUTCH
+   Analysis: Significantly underperforms in pressure
+
+📈 SHOT SELECTION:
+   Takes EASIER shots in clutch time

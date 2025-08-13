@@ -1,0 +1,35 @@
+
+============================================================
+CLUTCH SHOT QUALITY ANALYSIS: LEBRON JAMES
+============================================================
+
+Analyzed 1268 total shots
+Clutch shots (4th/OT + ≤5 min or ≤5 shot clock): 170
+Regular shots: 1098
+
+==================================================
+CLUTCH PERFORMANCE SUMMARY
+==================================================
+
+📊 FIELD GOAL PERCENTAGES:
+   Clutch Actual FG%:    0.547 (54.7%)
+   Clutch Expected FG%:  0.569 (56.9%)
+   Regular Actual FG%:   0.539 (53.9%)
+   Regular Expected FG%: 0.534 (53.4%)
+
+🎯 PERFORMANCE vs EXPECTED:
+   Clutch Performance:   -0.022
+   Regular Performance:  +0.005
+   Clutch Advantage:     -0.027
+
+🏀 SHOT DIFFICULTY:
+   Clutch Shot Quality:  0.569 (higher = easier shots)
+   Regular Shot Quality: 0.534
+   Difficulty Change:    +0.034
+
+🔍 CLUTCH ANALYSIS:
+   Rating: ❌ POOR CLUTCH
+   Analysis: Significantly underperforms in pressure
+
+📈 SHOT SELECTION:
+   Takes EASIER shots in clutch time
